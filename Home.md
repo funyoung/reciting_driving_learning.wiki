@@ -11,3 +11,33 @@ How can you talk about success? What do you think about it? You can equate it wi
 # Day 2: A lifelong career (Education)
 
 # Day 3: Jogging (Personal.Hobby)
+
+# Day 4: Body language (Culture)
+
+# Day 5: Sleep
+
+# Day 6: Swimming (Personal.Hobby)
+
+# Day 7: Dragon boat festival (Culture.Holiday)
+
+# Day 8: The government of the United States (Politics)
+
+# Day 9: Globalization
+
+# Day 10: Resources (Environment)
+
+# Day 11: Caring for five senses
+
+# Day 12: How technology helps people
+
+# Day 13: The American ways of marriage
+
+# Day 14: How to run a company
+
+# Day 15: The importance of communication
+
+# Day 16: The dangers of plastic bags
+
+# Day 17: Promotion
+
+# Day 18: 
