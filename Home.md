@@ -40,4 +40,28 @@ How can you talk about success? What do you think about it? You can equate it wi
 
 # Day 17: Promotion
 
-# Day 18: 
+# Day 18: Pareents and Teenagers
+
+# Day 19: Neibours
+
+# Day 20: Why should We Protect the Environment?
+
+# Day 21: Tipping
+
+# Day 22: Happy Vacation
+
+# Day 23: Small Business
+
+# Day 24: Catch a Mood
+
+# Day 25: The United Nations Day
+
+# Day 26: AI
+
+# Day 27: The Benifits of E-Commerce
+
+# Day 28: Differences between Chinese and American Eductation
+
+# Day 29:
+
+# Day 30: 
