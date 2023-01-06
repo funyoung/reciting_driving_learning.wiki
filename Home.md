@@ -61,7 +61,8 @@ If you are a boss, you might wonder how to run a company well, are there any bas
 
 # Day 27: The Benefits of E-Commerce
 
-# Day 28: Differences between Chinese and American Education
+# Day 28: [Differences between Chinese and American Education](https://github.com/funyoung/reciting_driving_learning/wiki/Day-28:-Differences-between-Chinese-and-American-Eductation)
+What are the different points between the Chinese and American approaches to education? The aims, the people(students, parents, teachers), and their attitude to knowledge.
 
 # Day 29: The 4 stages of Culture Shock
 
