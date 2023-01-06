@@ -3,22 +3,22 @@ Welcome to the wiki for reciting_driving_learning!
 This is a collection of notes on learning [reciting 30 essays in 40 days](https://www.bilibili.com/video/BV1DL4y1u734?is_story_h5=false&p=1&share_from=ugc&share_medium=android&share_plat=android&share_session_id=0e77979c-28ff-4114-badb-ff4042d4ae9a&share_source=WEIXIN&share_tag=s_i×tamp=1661931366&unique_k=f2dPZtE).
 
 # Introduction section
-To improve speaking skills, this program plans to recite 30 essays covering 7 topics in our life: personal, education, politics, economy, culture, society and environment. The plan is to recite a new essay every day, and each essay is repeated (recited) three times on the next, fifth and eleventh days after the first day of recitation, making the period 40 days. The plan is based on [the Ebbinghaus Forgetting Curve](https://www.mindtools.com/pages/article/forgetting-curve.htm#:~:text=The%20Forgetting%20Curve%2C%20or%20the,action%20to%20keep%20it%20there.) and attempts to retain memory of the material over the long term. Keep learning and using the materials in the essays as frequently as possible and take advantage of the course schedule as much as possible. While reciting, it is better to slow down first and try to correct the access to each pronunciation of each word by referring to the other excellent course on [how to correct your ccent](https://www.bilibili.com/video/BV1GV411x7io?spm_id_from=333.880.my_history.page.click).
+To improve speaking skills, this program plans to recite 30 essays covering 7 topics in our life: personal, education, politics, economy, culture, society, and environment. The plan is to recite a new essay every day, and each essay is repeated (recited) three times on the next, fifth, and eleventh days after the first day of recitation, making the period 40 days. The plan is based on [the Ebbinghaus Forgetting Curve](https://www.mindtools.com/pages/article/forgetting-curve.htm#:~:text=The%20Forgetting%20Curve%2C%20or%20the,action%20to%20keep%20it%20there.) and attempts to retain the memory of the material over the long term. Keep learning and using the materials in the essays as frequently as possible and take advantage of the course schedule as much as possible. While reciting, it is better to slow down first and try to correct the access to each pronunciation of each word by referring to the other excellent course on [how to correct your ccent](https://www.bilibili.com/video/BV1GV411x7io?spm_id_from=333.880.my_history.page.click).
 
 # Day 1: Success in Life (Personal).
-How can you talk about success? What do you think about it? You can equate it with accomplishments, wealth or fame, and in fact different people have different views about it. In this essay, success is presented as the fulfillment of one's dreams, which is an arduous process associated with a goal and the way to achieve it. So it is about the benefits of dreams, setting goals and the keys to success, and our will and determination to succeed.
+How can you talk about success? What do you think about it? You can equate it with accomplishments, wealth, or fame, and in fact, different people have different views about it. In this essay, success is presented as the fulfillment of one's dreams, which is an arduous process associated with a goal and the way to achieve it. So it is about the benefits of dreams, setting goals and the keys to success, and our will and determination to succeed.
 
 # Day 2: A lifelong career (Education)
 
-# Day 3: Jogging (Personal.Hobby)
+# Day 3: Jogging (Personal. Hobby)
 
 # Day 4: Body language (Culture)
 
 # Day 5: Sleep
 
-# Day 6: Swimming (Personal.Hobby)
+# Day 6: Swimming (Personal. Hobby)
 
-# Day 7: Dragon boat festival (Culture.Holiday)
+# Day 7: Dragon boat festival (Culture. Holiday)
 
 # Day 8: The government of the United States (Politics)
 
@@ -32,7 +32,8 @@ How can you talk about success? What do you think about it? You can equate it wi
 
 # Day 13: The American ways of marriage
 
-# Day 14: How to run a company
+# Day 14: [How to run a company](https://github.com/funyoung/reciting_driving_learning/wiki/Day-14:-How-to-run-a-company)
+If you are a boss, you might wonder how to run a company well, are there any basic rules should you follow with the employee? In this article, let's discover what are they.
 
 # Day 15: The importance of communication
 
@@ -40,11 +41,11 @@ How can you talk about success? What do you think about it? You can equate it wi
 
 # Day 17: Promotion
 
-# Day 18: Pareents and Teenagers
+# Day 18: Parents and Teenagers
 
-# Day 19: Neibours
+# Day 19: Neighbors
 
-# Day 20: Why should We Protect the Environment?
+# Day 20: Why Should We Protect the Environment?
 
 # Day 21: Tipping
 
@@ -58,10 +59,10 @@ How can you talk about success? What do you think about it? You can equate it wi
 
 # Day 26: AI
 
-# Day 27: The Benifits of E-Commerce
+# Day 27: The Benefits of E-Commerce
 
-# Day 28: Differences between Chinese and American Eductation
+# Day 28: Differences between Chinese and American Education
 
-# Day 29:
+# Day 29: The 4 stages of Culture Shock
 
-# Day 30: 
+# Day 30: Smog in Beijing
