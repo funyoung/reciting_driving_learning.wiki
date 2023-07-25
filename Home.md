@@ -57,7 +57,8 @@ If you are a boss, you might wonder how to run a company well, are there any bas
 
 # Day 25: The United Nations Day
 
-# Day 26: AI
+# Day 26: [AI](https://github.com/funyoung/reciting_driving_learning/wiki/Day-26:-AI)
+While artificial intellegence could be helpful to human beings, it can also be a threat. There is no question that the technology is here and it will continue change life of our planet.
 
 # Day 27: [The Benefits of E-Commerce](https://github.com/funyoung/reciting_driving_learning/wiki/Day-27:-The-Benefits-of-E%E2%80%90Commerce)
 What are the nemerous benifits that businesses can learn to take advantage of? The 4 most notable ones are gobal market, around-the-clock availability, reduced costs, and inventory managment.
