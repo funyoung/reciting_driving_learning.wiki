@@ -55,7 +55,7 @@ If you are a boss, you might wonder how to run a company well, are there any bas
 
 # Day 24: Catch a Mood
 
-# Day 25: The United Nations Day
+# Day 25: [The United Nations Day](https://github.com/funyoung/reciting_driving_learning/wiki/Day-25:-The-United-Nations-Day)
 
 # Day 26: [AI](https://github.com/funyoung/reciting_driving_learning/wiki/Day-26:-AI)
 While artificial intellegence could be helpful to human beings, it can also be a threat. There is no question that the technology is here and it will continue change life of our planet.
