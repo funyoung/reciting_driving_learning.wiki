@@ -59,12 +59,14 @@ If you are a boss, you might wonder how to run a company well, are there any bas
 
 # Day 26: AI
 
-# Day 27: The Benefits of E-Commerce
+# Day 27: [The Benefits of E-Commerce](https://github.com/funyoung/reciting_driving_learning/wiki/Day-27:-The-Benefits-of-E%E2%80%90Commerce)
+What are the nemerous benifits that businesses can learn to take advantage of? The 4 most notable ones are gobal market, around-the-clock availability, reduced costs, and inventory managment.
 
 # Day 28: [Differences between Chinese and American Education](https://github.com/funyoung/reciting_driving_learning/wiki/Day-28:-Differences-between-Chinese-and-American-Eductation)
 What are the different points between the Chinese and American approaches to education? The aims, the people(students, parents, teachers), and their attitude to knowledge.
 
 # Day 29: [The 4 Stages of Culture Shock](https://github.com/funyoung/reciting_driving_learning/wiki/Day-29:-The-4-Stages-of-Culture-Shock)
+There are generally 4 phases to move through cultural shock, honeymoon, frustration, adjustment and acceptance.
 
 # Day 30: [Smog in Beijing](https://github.com/funyoung/reciting_driving_learning/wiki/Day-30-Smog-in-Beijing)
 What does a serious smog problem look like? Why does it keep blanketing the city? Though it will a long way to return, could we affirm a commitment for hope and peace?
